@@ -85,7 +85,7 @@ Custom objects will be created in Analysis Service as follow:
 ## List of custom objects
 | ID          | icon     | Custom object type    | 
 | ------------|:--------:|:----------------------|
-| 2127005     |<img src="https://github.com/CAST-Extend/com.castsoftware.uc.clist/blob/main/Configuration/Languages/CLIST/res/CLISTProgram.ico" alt="CLIST Program" width="32" height="32"> |CLIST Program        |
+| 2127005     |<img src="https://github.com/CAST-Extend/com.castsoftware.uc.clist/blob/main/Configuration/Languages/CLIST/res/CLISTProgram.ICO" alt="CLIST Program" width="32" height="32"> |CLIST Program        |
 
 <a name="links"></a>
 ## List of links created by the extension   
