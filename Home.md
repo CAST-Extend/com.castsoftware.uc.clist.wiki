@@ -50,12 +50,16 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 An Analysis Unit needs to be created, unless auto-discovery is activated by adding the following to the code-scanner-config.xml file:
 
+`
 <discoverer extensionId="com.castsoftware.uc.clist" dmtId="clistfilediscoverer" fileExtensions=".CLIST;.clist;" label="CLIST"/>
+`
 
 in section:
 
+`
 <packages>
   <package packageType="delivery.SourceFilesPackage" extractorType="dmtdevfolderextractor.SourceFolderExtractor">
+`
 
 <a name="operation"></a>
 # Operation instructions
