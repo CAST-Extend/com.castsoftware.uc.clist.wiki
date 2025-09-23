@@ -118,4 +118,4 @@ TODO: insert a view
 First version published   
 
 ## Version 1.0.2
-Version is compatible in Linux
+Version is compatible in 8.4
