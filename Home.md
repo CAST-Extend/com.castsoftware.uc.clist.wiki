@@ -33,7 +33,7 @@ When your application uses CLIST and your use case is App2App Dependencies
 <a name="aipcompatibility"></a>
 # CAST AIP compatibility
 
-This extension is compatible with all AIP versions from 8.3.3 to 8.3.50, and will be also in future versions.
+This extension is compatible with all AIP versions from 8.3.x and 8.4.x
 It relies on Extension SDK.
 
 <a name="supporteddbms"></a>
@@ -116,3 +116,6 @@ TODO: insert a view
 # Release Notes
 ## Version 1.0.1
 First version published   
+
+## Version 1.0.2
+Version is compatible in Linux
